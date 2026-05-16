@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Porch</title>
+    <meta
+      name="description"
+      content="Porch is a cozy voice, video, and chat home for friends."
+    />
+    <link rel="icon" href="/porch-chat-icon.svg" />
+    <link rel="apple-touch-icon" href="/porch-chat-icon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/site.js" defer></script>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Porch home">
+        <img src="/porch-chat-icon.svg" alt="" />
+        <span>Porch</span>
+      </a>
+      <nav>
+        <a href="#top">Download</a>
+        <a href="https://app.porch.chat">Open App</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <img class="wordmark" src="/porch-chat-logo.svg" alt="Porch.chat" />
+          <p class="eyebrow">Pull up. Talk awhile.</p>
+          <h1>Your place to hang out.</h1>
+          <p>
+            A private chat home for friends: spaces, DMs, voice, video, and
+            screen share in one cozy app.
+          </p>
+          <div class="actions">
+            <div class="download-menu" id="download-menu">
+              <a
+                class="button primary download-main"
+                id="smart-download"
+                href="https://updates.porch.chat/download/windows/"
+              >
+                Download for Windows
+              </a>
+              <button
+                class="download-toggle"
+                id="download-toggle"
+                type="button"
+                aria-label="Choose another download"
+                aria-expanded="false"
+                aria-controls="download-options"
+              >
+                v
+              </button>
+              <div class="download-options" id="download-options" role="menu">
+                <a role="menuitem" href="https://updates.porch.chat/download/windows/">Windows installer</a>
+                <a role="menuitem" href="https://updates.porch.chat/download/linux/appimage/">Linux AppImage</a>
+                <a role="menuitem" href="https://updates.porch.chat/download/linux/deb/">Linux DEB</a>
+              </div>
+            </div>
+            <a class="button" href="https://app.porch.chat">Open in Browser</a>
+          </div>
+          <div class="feature-band" aria-label="Porch features">
+            <article>
+              <span>Spaces</span>
+              <p>Separate rooms for games, plans, watch nights, and whatever else is happening.</p>
+            </article>
+            <article>
+              <span>Calls</span>
+              <p>Voice, video, and screen share are built into the same place you chat.</p>
+            </article>
+            <article>
+              <span>Invites</span>
+              <p>Access stays intentional, so the Porch feels like your people.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="app-demo" aria-label="Porch app preview">
+          <div class="space-rail">
+            <img src="/porch-chat-icon.svg" alt="" />
+            <span class="rail-dot active">G</span>
+            <span class="rail-dot">M</span>
+            <span class="rail-dot">+</span>
+          </div>
+          <aside class="channel-list">
+            <strong>Game night</strong>
+            <button class="selected"># lobby</button>
+            <button># clips</button>
+            <button># plans</button>
+            <div class="voice-room">
+              <span class="live-dot"></span>
+              Lobby voice
+              <small>3 talking</small>
+            </div>
+          </aside>
+          <section class="message-pane">
+            <div class="demo-topbar">
+              <strong># lobby</strong>
+              <span>Tonight</span>
+            </div>
+            <div class="demo-message">
+              <span>Avery</span>
+              <p>We starting after dinner?</p>
+            </div>
+            <div class="demo-message me">
+              <span>Jordan</span>
+              <p>Yep, lobby is open.</p>
+            </div>
+            <div class="screen-tile">
+              <div>
+                <strong>Morgan's screen</strong>
+                <small>1440p · 60fps</small>
+              </div>
+            </div>
+            <div class="composer">Message #lobby</div>
+          </section>
+        </div>
+      </section>
+
+    </main>
+  </body>
+</html>
