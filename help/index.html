@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Porch Help</title>
+    <meta name="description" content="Help getting started with Porch chat, calls, screen sharing, and desktop updates." />
+    <meta name="theme-color" content="#111210" />
+    <link rel="icon" href="/porch-chat-icon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Porch home">
+        <img src="/porch-chat-icon.svg" alt="" />
+        <span>Porch</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/status/">Status</a>
+        <a href="/help/" aria-current="page">Help</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="https://canary.porch.chat">Canary</a>
+        <a class="nav-cta" href="https://app.porch.chat">Open Porch</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="page-hero">
+        <p class="eyebrow">Porch help</p>
+        <h1>Make yourself<br />at home.</h1>
+        <p class="lede">
+          The quick answers for accounts, conversations, calls, sharing, and
+          keeping Porch up to date.
+        </p>
+      </section>
+
+      <div class="help-layout">
+        <nav class="help-nav" aria-label="Help topics">
+          <strong>Topics</strong>
+          <a href="#getting-started">Getting started</a>
+          <a href="#friends-spaces">Friends & spaces</a>
+          <a href="#calls-sharing">Calls & sharing</a>
+          <a href="#notifications">Notifications</a>
+          <a href="#desktop">Desktop app</a>
+          <a href="#troubleshooting">Troubleshooting</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="help-copy">
+          <section class="help-section" id="getting-started">
+            <h2>Getting started</h2>
+            <details open>
+              <summary>How do I create an account?</summary>
+              <p>
+                Porch is invite-only. Ask an existing member for a one-person
+                registration link, open it, and create your account. The link
+                creates only your account; it does not automatically add you
+                to a community or group conversation.
+              </p>
+            </details>
+            <details>
+              <summary>Where do I sign in?</summary>
+              <p>
+                Use <a href="https://app.porch.chat">app.porch.chat</a> for the
+                Stable client. Your same account also works in
+                <a href="https://canary.porch.chat">Canary</a>.
+              </p>
+            </details>
+            <details>
+              <summary>What is Canary?</summary>
+              <p>
+                Canary gets Porch changes first. It uses the same account and
+                backend as Stable, but it may change more often.
+              </p>
+            </details>
+          </section>
+
+          <section class="help-section" id="friends-spaces">
+            <h2>Friends & spaces</h2>
+            <details open>
+              <summary>How are DMs and communities organized?</summary>
+              <p>
+                Direct messages and group DMs live in the Home area.
+                Communities have their own icon in the left rail and contain
+                text channels and voice rooms.
+              </p>
+            </details>
+            <details>
+              <summary>How do I invite someone?</summary>
+              <p>
+                Use the person-plus shortcut in the left rail or open
+                <strong>User settings → Invites</strong> to create an account
+                link. After your friend registers, send a separate community
+                or group invite for the place you want them to join.
+              </p>
+            </details>
+          </section>
+
+          <section class="help-section" id="calls-sharing">
+            <h2>Calls & sharing</h2>
+            <details open>
+              <summary>How do I start voice or video?</summary>
+              <p>
+                Join a voice room in a community, or open a DM and use its call
+                controls. Porch will ask for microphone or camera permission
+                the first time each device is used.
+              </p>
+            </details>
+            <details>
+              <summary>Can I share a screen or capture card?</summary>
+              <p>
+                Yes. Choose screen share during a call to select a display,
+                window, browser tab, or a video capture source exposed by your
+                operating system. Capture-card aspect ratios are preserved
+                rather than stretched.
+              </p>
+            </details>
+            <details>
+              <summary>My old camera preview is still visible.</summary>
+              <p>
+                Confirm the camera button is off, then leave and rejoin the
+                call. If the tile remains, reload Porch and report the browser,
+                operating system, and camera or capture-card model.
+              </p>
+            </details>
+          </section>
+
+          <section class="help-section" id="notifications">
+            <h2>Notifications</h2>
+            <details open>
+              <summary>How do I enable push notifications?</summary>
+              <p>
+                Open <strong>User settings → Notifications</strong>, enable
+                desktop notifications, and allow the browser or operating
+                system prompt. Community and channel notification settings can
+                be adjusted separately.
+              </p>
+            </details>
+            <details>
+              <summary>Can Porch be installed on mobile?</summary>
+              <p>
+                The web app is the current mobile path. In a supported mobile
+                browser, use “Add to Home Screen” to install the Porch PWA.
+              </p>
+            </details>
+          </section>
+
+          <section class="help-section" id="desktop">
+            <h2>Desktop app</h2>
+            <details open>
+              <summary>Why does Windows warn about the installer?</summary>
+              <p>
+                Porch’s Windows builds are currently unsigned. Download only
+                from <strong>releases.porch.chat</strong>, then compare the
+                installer with the published SHA-256 file when you want an
+                additional integrity check.
+              </p>
+            </details>
+            <details>
+              <summary>Does Porch update itself?</summary>
+              <p>
+                Yes. Stable follows the Stable update feed and Canary follows
+                the Canary feed. The two clients install separately and never
+                switch channels behind your back.
+              </p>
+            </details>
+          </section>
+
+          <section class="help-section" id="troubleshooting">
+            <h2>Troubleshooting</h2>
+            <details open>
+              <summary>Porch is stuck loading.</summary>
+              <ol>
+                <li>Check the <a href="/status/">Porch status page</a>.</li>
+                <li>Reload the app once.</li>
+                <li>Disable a content blocker for Porch and retry.</li>
+                <li>Try Stable if you are on Canary, or Canary if you are on Stable.</li>
+              </ol>
+            </details>
+            <details>
+              <summary>Calls are laggy or will not connect.</summary>
+              <p>
+                Try a wired connection, stop other high-bandwidth transfers,
+                and confirm that your firewall allows WebRTC traffic. Include
+                whether audio, camera, or screen sharing is affected when you
+                report it.
+              </p>
+            </details>
+          </section>
+
+          <section class="help-section wide help-contact" id="contact">
+            <div>
+              <h2>Still stuck?</h2>
+              <p>
+                Send the account name, affected client, approximate time, and
+                what you expected to happen. Never send your password.
+              </p>
+            </div>
+            <a class="button primary" href="mailto:admin@porch.chat">Email admin@porch.chat</a>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Help for the people on your Porch.</span>
+      <nav aria-label="Footer navigation">
+        <a href="/">Home</a>
+        <a href="/status/">Status</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="https://app.porch.chat">Open Porch</a>
+      </nav>
+    </footer>
+  </body>
+</html>

@@ -3,129 +3,209 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Porch</title>
+    <title>Porch — Your people. Your place.</title>
     <meta
       name="description"
-      content="Porch is a cozy voice, video, and chat home for friends."
+      content="Porch is a private home for close friends—with chat, voice, video, and screen sharing in one place."
     />
+    <meta name="theme-color" content="#111210" />
     <link rel="icon" href="/porch-chat-icon.svg" />
     <link rel="apple-touch-icon" href="/porch-chat-icon.svg" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
-  <body id="top">
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="/" aria-label="Porch home">
         <img src="/porch-chat-icon.svg" alt="" />
         <span>Porch</span>
       </a>
-      <nav>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/status/">Status</a>
+        <a href="/help/">Help</a>
+        <a href="/privacy/">Privacy</a>
         <a href="https://canary.porch.chat">Canary</a>
-        <a href="https://app.porch.chat">Open App</a>
+        <a class="nav-cta" href="https://app.porch.chat">Open Porch</a>
       </nav>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <img class="wordmark" src="/porch-chat-logo.svg" alt="Porch.chat" />
+    <main id="content">
+      <section class="home-hero">
+        <div class="home-copy">
           <p class="eyebrow">Pull up. Talk awhile.</p>
-          <h1>Your place to hang out.</h1>
-          <p>
-            A private chat home for friends: spaces, DMs, voice, video, and
-            screen share in one cozy app.
+          <h1>Your people.<br />Your place.</h1>
+          <p class="lede">
+            Private chat, voice, video, and screen sharing for close friends.
+            All in one cozy place.
           </p>
           <div class="actions">
-            <a class="button primary" href="https://app.porch.chat">Open Porch</a>
-            <a class="button" href="https://canary.porch.chat">Try Canary</a>
+            <a class="button primary" href="https://app.porch.chat">
+              <span aria-hidden="true">⌂</span>
+              Open Porch
+            </a>
+            <a
+              class="button"
+              href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe"
+            >
+              <span aria-hidden="true">↓</span>
+              Download for Windows
+            </a>
           </div>
-          <section class="desktop-downloads" aria-labelledby="desktop-downloads-title">
-            <div>
-              <p class="eyebrow">Windows desktop</p>
-              <h2 id="desktop-downloads-title">Pick your Porch.</h2>
-              <p>
-                Stable is the everyday build. Canary gets Porch changes first
-                and installs separately, so you can keep both.
-              </p>
-            </div>
-            <div class="download-actions">
-              <a
-                class="button primary"
-                href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe"
-              >Download Stable</a>
-              <a
-                class="button"
-                href="https://releases.porch.chat/desktop/canary/win32/x64/porch_desktop_canary-win-Setup.exe"
-              >Download Canary</a>
-            </div>
-            <p class="unsigned-note">
-              These Windows builds are currently unsigned. Windows may show
-              “Unknown Publisher” or a Microsoft Defender SmartScreen warning.
-              Only continue when the download is from
-              <strong>releases.porch.chat</strong>. You can verify the installer
-              against the
-              <a href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe.sha256">Stable SHA-256</a>
-              or
-              <a href="https://releases.porch.chat/desktop/canary/win32/x64/porch_desktop_canary-win-Setup.exe.sha256">Canary SHA-256</a>.
-            </p>
-          </section>
-          <div class="feature-band" aria-label="Porch features">
-            <article>
-              <span>Spaces</span>
-              <p>Separate rooms for games, plans, watch nights, and whatever else is happening.</p>
-            </article>
-            <article>
-              <span>Calls</span>
-              <p>Voice, video, and screen share are built into the same place you chat.</p>
-            </article>
-            <article>
-              <span>Invites</span>
-              <p>Access stays intentional, so the Porch feels like your people.</p>
-            </article>
-          </div>
+          <p class="build-note">
+            <span class="status-dot"></span>
+            Stable for Windows
+            <span aria-hidden="true">·</span>
+            <a href="https://canary.porch.chat">Canary gets changes first</a>
+          </p>
         </div>
 
-        <div class="app-demo" aria-label="Porch app preview">
-          <div class="space-rail">
-            <img src="/porch-chat-icon.svg" alt="" />
-            <span class="rail-dot active">G</span>
-            <span class="rail-dot">M</span>
-            <span class="rail-dot">+</span>
+        <div class="product-window" aria-label="Preview of the Porch app">
+          <div class="window-bar">
+            <span class="window-brand">
+              <img src="/porch-chat-icon.svg" alt="" />
+              Porch
+            </span>
+            <span class="window-controls" aria-hidden="true">— □ ×</span>
           </div>
-          <aside class="channel-list">
-            <strong>Game night</strong>
-            <button class="selected"># lobby</button>
-            <button># clips</button>
-            <button># plans</button>
-            <div class="voice-room">
-              <span class="live-dot"></span>
-              Lobby voice
-              <small>3 talking</small>
-            </div>
-          </aside>
-          <section class="message-pane">
-            <div class="demo-topbar">
-              <strong># lobby</strong>
-              <span>Tonight</span>
-            </div>
-            <div class="demo-message">
-              <span>Avery</span>
-              <p>We starting after dinner?</p>
-            </div>
-            <div class="demo-message me">
-              <span>Jordan</span>
-              <p>Yep, lobby is open.</p>
-            </div>
-            <div class="screen-tile">
-              <div>
-                <strong>Morgan's screen</strong>
-                <small>1440p · 60fps</small>
+          <div class="app-preview">
+            <aside class="preview-rail" aria-hidden="true">
+              <img src="/porch-chat-icon.svg" alt="" />
+              <span class="rail-item selected">⌂</span>
+              <span class="rail-item">P</span>
+              <span class="rail-item">G</span>
+              <span class="rail-item">+</span>
+            </aside>
+            <aside class="preview-sidebar">
+              <div class="quick-switcher">Quick switcher <kbd>Ctrl K</kbd></div>
+              <button class="sidebar-row active" type="button">Friends</button>
+              <button class="sidebar-row" type="button">Personal notes</button>
+              <div class="sidebar-label">
+                <span>Direct messages</span>
+                <span>+</span>
               </div>
-            </div>
-            <div class="composer">Message #lobby</div>
-          </section>
+              <button class="dm-row" type="button">
+                <span class="avatar avatar-maya">M</span>
+                Maya
+              </button>
+              <button class="dm-row" type="button">
+                <span class="avatar avatar-caleb">C</span>
+                Game night
+              </button>
+              <div class="preview-account">
+                <span class="avatar avatar-porch">P</span>
+                <span><strong>You</strong><small>Online</small></span>
+                <span aria-hidden="true">⚙</span>
+              </div>
+            </aside>
+            <section class="preview-main">
+              <div class="preview-topbar">
+                <strong>My friends</strong>
+                <span class="preview-tab active">Online</span>
+                <span class="preview-tab">All</span>
+                <span class="preview-tab">Pending</span>
+                <span class="preview-tab add">Add friend</span>
+              </div>
+              <div class="preview-search">Search online friends</div>
+              <div class="friend-list">
+                <div class="friend-row">
+                  <span class="avatar avatar-maya">M</span>
+                  <span><strong>Maya</strong><small>In Lounge voice</small></span>
+                  <span class="friend-action">•••</span>
+                </div>
+                <div class="friend-row">
+                  <span class="avatar avatar-caleb">C</span>
+                  <span><strong>Caleb</strong><small>Playing together</small></span>
+                  <span class="friend-action">•••</span>
+                </div>
+                <div class="friend-row">
+                  <span class="avatar avatar-sophie">S</span>
+                  <span><strong>Sophie</strong><small>Online</small></span>
+                  <span class="friend-action">•••</span>
+                </div>
+              </div>
+            </section>
+            <aside class="preview-now">
+              <strong>Active now</strong>
+              <div class="activity-card">
+                <span class="activity-icon">◉</span>
+                <strong>Game night</strong>
+                <small>3 friends in voice</small>
+                <span class="tiny-avatars">M C S</span>
+              </div>
+              <p>Friends in voice and games show up here.</p>
+            </aside>
+          </div>
         </div>
       </section>
 
+      <section class="capability-strip" aria-label="What Porch is for">
+        <article>
+          <span class="capability-icon" aria-hidden="true">•••</span>
+          <div>
+            <h2>Talk</h2>
+            <p>Clear voice and video for real conversations.</p>
+          </div>
+        </article>
+        <article>
+          <span class="capability-icon" aria-hidden="true">▣</span>
+          <div>
+            <h2>Share</h2>
+            <p>Screens, clips, and plans—share what matters.</p>
+          </div>
+        </article>
+        <article>
+          <span class="capability-icon" aria-hidden="true">◎</span>
+          <div>
+            <h2>Stay close</h2>
+            <p>Spaces for your people, always a click away.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="download-section" id="downloads">
+        <div>
+          <p class="eyebrow">Windows desktop</p>
+          <h2>Pick your Porch.</h2>
+          <p>
+            Stable is the everyday build. Canary receives Porch changes first
+            and installs separately, so you can keep both.
+          </p>
+        </div>
+        <div class="download-panel">
+          <a
+            class="download-row"
+            href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe"
+          >
+            <span><strong>Porch Stable</strong><small>Everyday Windows build</small></span>
+            <span>Download ↓</span>
+          </a>
+          <a
+            class="download-row"
+            href="https://releases.porch.chat/desktop/canary/win32/x64/porch_desktop_canary-win-Setup.exe"
+          >
+            <span><strong>Porch Canary</strong><small>Newest changes first</small></span>
+            <span>Download ↓</span>
+          </a>
+          <p class="unsigned-note">
+            Windows builds are currently unsigned and may show an “Unknown
+            Publisher” or SmartScreen warning. Only continue when the download
+            is from <strong>releases.porch.chat</strong>. Verification:
+            <a href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe.sha256">Stable SHA-256</a>
+            ·
+            <a href="https://releases.porch.chat/desktop/canary/win32/x64/porch_desktop_canary-win-Setup.exe.sha256">Canary SHA-256</a>.
+          </p>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <span>Porch is built for friends.</span>
+      <nav aria-label="Footer navigation">
+        <a href="/status/">Status</a>
+        <a href="/help/">Help</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="mailto:admin@porch.chat">Contact</a>
+      </nav>
+    </footer>
   </body>
 </html>
