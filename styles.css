@@ -196,6 +196,48 @@ h2 {
   transform: translateY(-2px);
 }
 
+.desktop-downloads {
+  background: rgba(16, 19, 18, 0.58);
+  border: 1px solid rgba(158, 228, 208, 0.22);
+  border-radius: 8px;
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 18px;
+}
+
+.desktop-downloads h2 {
+  color: #fff7ec;
+  font-size: clamp(20px, 2vw, 28px);
+  margin: 2px 0 6px;
+}
+
+.desktop-downloads p {
+  color: #d2c5b4;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.unsigned-note {
+  border-top: 1px solid rgba(255, 247, 236, 0.12);
+  padding-top: 13px;
+}
+
+.unsigned-note a {
+  color: #9ee4d0;
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-color: rgba(158, 228, 208, 0.45);
+  text-underline-offset: 3px;
+}
+
 .feature-band {
   display: grid;
   gap: 10px;

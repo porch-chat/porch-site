@@ -38,10 +38,36 @@
             <a class="button primary" href="https://app.porch.chat">Open Porch</a>
             <a class="button" href="https://canary.porch.chat">Try Canary</a>
           </div>
-          <p class="release-note">
-            Install Porch from your browser today. Signed desktop installers
-            will return here after release acceptance.
-          </p>
+          <section class="desktop-downloads" aria-labelledby="desktop-downloads-title">
+            <div>
+              <p class="eyebrow">Windows desktop</p>
+              <h2 id="desktop-downloads-title">Pick your Porch.</h2>
+              <p>
+                Stable is the everyday build. Canary gets Porch changes first
+                and installs separately, so you can keep both.
+              </p>
+            </div>
+            <div class="download-actions">
+              <a
+                class="button primary"
+                href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe"
+              >Download Stable</a>
+              <a
+                class="button"
+                href="https://releases.porch.chat/desktop/canary/win32/x64/porch_desktop_canary-win-Setup.exe"
+              >Download Canary</a>
+            </div>
+            <p class="unsigned-note">
+              These Windows builds are currently unsigned. Windows may show
+              “Unknown Publisher” or a Microsoft Defender SmartScreen warning.
+              Only continue when the download is from
+              <strong>releases.porch.chat</strong>. You can verify the installer
+              against the
+              <a href="https://releases.porch.chat/desktop/stable/win32/x64/porch_desktop-win-Setup.exe.sha256">Stable SHA-256</a>
+              or
+              <a href="https://releases.porch.chat/desktop/canary/win32/x64/porch_desktop_canary-win-Setup.exe.sha256">Canary SHA-256</a>.
+            </p>
+          </section>
           <div class="feature-band" aria-label="Porch features">
             <article>
               <span>Spaces</span>
